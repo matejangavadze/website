@@ -79,7 +79,12 @@
                 type="password"
                 id="password"
                 placeholder="Enter Password"
+                oninput="updatePasswordStrength(this.value)"
               />
+              <div class="password-strength">
+                <div class="password-strength-bar"></div>
+              </div>
+              <p class="password-strength-text"></p>
               <p class="error-message" id="password-error"></p>
             </div>
             <div class="form-group">

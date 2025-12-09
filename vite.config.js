@@ -10,6 +10,7 @@ export default defineConfig({
         signup: resolve(__dirname, "signup.html"),
         cart: resolve(__dirname, "cart.html"),
         checkout: resolve(__dirname, "checkout.html"),
+        course_details: resolve(__dirname, "course-details.html"),
       },
     },
   },

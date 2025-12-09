@@ -24,12 +24,16 @@
       <div class="nav-right">
         <a href="#" class="teach-link">Teach on Byway</a>
         <div class="nav-icons">
-          <span class="nav-icon">♡</span>
+          <span class="nav-icon wishlist-icon">
+            ♡
+            <span class="wishlist-count" style="display: none">0</span>
+          </span>
           <span class="nav-icon" onclick="goToCart()">
             🛒
             <span class="cart-count" style="display: none">0</span>
           </span>
           <span class="nav-icon">🔔</span>
+          <button class="dark-mode-toggle" onclick="toggleDarkMode()" title="Toggle Dark Mode"></button>
         </div>
 
         <!-- Auth buttons (shown when logged out) -->
@@ -226,6 +230,9 @@
         </div>
       </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">↑</button>
 
     <!-- jQuery CDN -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
