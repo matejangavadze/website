@@ -1,0 +1,23 @@
+{
+  "name": "byway-online-learning",
+  "version": "1.0.0",
+  "description": "Byway - Online Learning Platform with Vanilla HTML/CSS/JS",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "education",
+    "learning",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
