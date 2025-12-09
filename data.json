@@ -1,0 +1,172 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Beginner's Guide to Design",
+      "author": "Ronald Richards",
+      "rating": 5.0,
+      "ratingCount": 1200,
+      "hours": 22,
+      "lectures": 155,
+      "level": "Beginner",
+      "price": 149.9,
+      "category": "design",
+      "chapters": 18,
+      "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=400"
+    },
+    {
+      "id": 2,
+      "title": "Introduction to User Experience Design",
+      "author": "John Doe",
+      "rating": 4.6,
+      "ratingCount": 250,
+      "hours": 22,
+      "lectures": 155,
+      "level": "All levels",
+      "price": 45.0,
+      "category": "design",
+      "chapters": 15,
+      "image": "https://images.unsplash.com/photo-1559028012-481c04fa702d?w=400"
+    },
+    {
+      "id": 3,
+      "title": "Web Development Bootcamp",
+      "author": "Sarah Johnson",
+      "rating": 4.8,
+      "ratingCount": 890,
+      "hours": 45,
+      "lectures": 320,
+      "level": "Beginner",
+      "price": 199.9,
+      "category": "development",
+      "chapters": 25,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400"
+    },
+    {
+      "id": 4,
+      "title": "Advanced JavaScript Patterns",
+      "author": "Mike Chen",
+      "rating": 4.9,
+      "ratingCount": 567,
+      "hours": 18,
+      "lectures": 95,
+      "level": "Advanced",
+      "price": 129.9,
+      "category": "development",
+      "chapters": 12,
+      "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=400"
+    },
+    {
+      "id": 5,
+      "title": "Digital Marketing Mastery",
+      "author": "Emily Brown",
+      "rating": 4.5,
+      "ratingCount": 430,
+      "hours": 30,
+      "lectures": 180,
+      "level": "Intermediate",
+      "price": 89.9,
+      "category": "marketing",
+      "chapters": 20,
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400"
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Design Fundamentals",
+      "author": "Ronald Richards",
+      "rating": 4.7,
+      "ratingCount": 780,
+      "hours": 25,
+      "lectures": 140,
+      "level": "Beginner",
+      "price": 119.9,
+      "category": "design",
+      "chapters": 16,
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400"
+    },
+    {
+      "id": 7,
+      "title": "Python for Data Science",
+      "author": "Alex Turner",
+      "rating": 4.8,
+      "ratingCount": 1100,
+      "hours": 40,
+      "lectures": 250,
+      "level": "Intermediate",
+      "price": 159.9,
+      "category": "development",
+      "chapters": 22,
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400"
+    },
+    {
+      "id": 8,
+      "title": "Photography Masterclass",
+      "author": "Lisa White",
+      "rating": 4.6,
+      "ratingCount": 340,
+      "hours": 15,
+      "lectures": 85,
+      "level": "All levels",
+      "price": 79.9,
+      "category": "photography",
+      "chapters": 10,
+      "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400"
+    },
+    {
+      "id": 9,
+      "title": "Mobile App Development with React Native",
+      "author": "David Kim",
+      "rating": 4.7,
+      "ratingCount": 620,
+      "hours": 35,
+      "lectures": 200,
+      "level": "Intermediate",
+      "price": 179.9,
+      "category": "development",
+      "chapters": 24,
+      "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400"
+    }
+  ],
+  "mentors": [
+    {
+      "id": 1,
+      "name": "Ronald Richards",
+      "role": "UI/UX Designer",
+      "rating": 4.9,
+      "students": 2400,
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150"
+    },
+    {
+      "id": 2,
+      "name": "Sarah Johnson",
+      "role": "Web Developer",
+      "rating": 4.9,
+      "students": 2400,
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150"
+    },
+    {
+      "id": 3,
+      "name": "Mike Chen",
+      "role": "Software Engineer",
+      "rating": 4.9,
+      "students": 2400,
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150"
+    },
+    {
+      "id": 4,
+      "name": "Emily Brown",
+      "role": "Marketing Expert",
+      "rating": 4.9,
+      "students": 2400,
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150"
+    },
+    {
+      "id": 5,
+      "name": "Alex Turner",
+      "role": "Data Scientist",
+      "rating": 4.9,
+      "students": 2400,
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150"
+    }
+  ]
+}

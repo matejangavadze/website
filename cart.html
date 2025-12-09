@@ -1,125 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Byway - Shopping Cart</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!-- Header -->
     <header class="header">
-        <a href="index.html" class="logo">
-            <div class="logo-icon"></div>
-            <span>Byway</span>
-        </a>
-        
-        <div class="nav-center">
-            <button class="categories-btn">Categories</button>
-            <div class="search-box">
-                <input type="text" placeholder="Search courses">
-            </div>
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Byway</span>
+      </a>
+
+      <div class="nav-center">
+        <button class="categories-btn">Categories</button>
+        <div class="search-box">
+          <input type="text" placeholder="Search courses" />
         </div>
-        
-        <div class="nav-right">
-            <a href="#" class="teach-link">Teach on Byway</a>
-            <div class="nav-icons">
-                <span class="nav-icon">♡</span>
-                <span class="nav-icon" onclick="goToCart()">
-                    🛒
-                    <span class="cart-count" style="display: none;">0</span>
-                </span>
-                <span class="nav-icon">🔔</span>
-            </div>
-            
-            <!-- Auth buttons (shown when logged out) -->
-            <div class="auth-buttons" id="auth-buttons">
-                <a href="login.html"><button class="btn-login">Log In</button></a>
-                <a href="signup.html"><button class="btn-signup">Sign Up</button></a>
-            </div>
-            
-            <!-- User section (shown when logged in) -->
-            <div class="nav-icons" id="user-section" style="display: none;">
-                <div class="user-avatar" onclick="handleLogout()">J</div>
-            </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="#" class="teach-link">Teach on Byway</a>
+        <div class="nav-icons">
+          <span class="nav-icon">♡</span>
+          <span class="nav-icon" onclick="goToCart()">
+            🛒
+            <span class="cart-count" style="display: none">0</span>
+          </span>
+          <span class="nav-icon">🔔</span>
         </div>
+
+        <!-- Auth buttons (shown when logged out) -->
+        <div class="auth-buttons" id="auth-buttons">
+          <a href="login.html"><button class="btn-login">Log In</button></a>
+          <a href="signup.html"><button class="btn-signup">Sign Up</button></a>
+        </div>
+
+        <!-- User section (shown when logged in) -->
+        <div class="nav-icons" id="user-section" style="display: none">
+          <div class="user-avatar" onclick="handleLogout()">J</div>
+        </div>
+      </div>
     </header>
 
     <!-- Main Content -->
     <main class="page-container">
-        <h1 class="page-title">Shopping Cart</h1>
-        
-        <!-- Breadcrumb -->
-        <div class="breadcrumb">
-            <a href="index.html">Categories</a>
-            <span>›</span>
-            <span>Details</span>
-            <span>›</span>
-            <span style="color: #3b82f6;">Shopping Cart</span>
+      <h1 class="page-title">Shopping Cart</h1>
+
+      <!-- Breadcrumb -->
+      <div class="breadcrumb">
+        <a href="index.html">Categories</a>
+        <span>›</span>
+        <span>Details</span>
+        <span>›</span>
+        <span style="color: #3b82f6">Shopping Cart</span>
+      </div>
+
+      <p class="cart-count-label" id="cart-count-label">0 Courses in cart</p>
+
+      <div class="cart-layout">
+        <!-- Cart Items -->
+        <div class="cart-items" id="cart-items">
+          <!-- Cart items will be rendered here by JavaScript -->
         </div>
-        
-        <p class="cart-count-label" id="cart-count-label">0 Courses in cart</p>
-        
-        <div class="cart-layout">
-            <!-- Cart Items -->
-            <div class="cart-items" id="cart-items">
-                <!-- Cart items will be rendered here by JavaScript -->
-            </div>
-            
-            <!-- Order Summary -->
-            <div class="order-summary" id="order-summary">
-                <!-- Order summary will be rendered here by JavaScript -->
-            </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary" id="order-summary">
+          <!-- Order summary will be rendered here by JavaScript -->
         </div>
+      </div>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <div class="logo">
-                    <div class="logo-icon"></div>
-                    <span>Byway</span>
-                </div>
-                <p>Empowering learners through accessible and engaging online education.</p>
-                <p>Byway is a leading online learning platform dedicated to providing high-quality, flexible, and affordable educational experiences.</p>
-            </div>
-            
-            <div class="footer-column">
-                <h4>Get Help</h4>
-                <a href="#">Contact Us</a>
-                <a href="#">Latest Articles</a>
-                <a href="#">FAQ</a>
-            </div>
-            
-            <div class="footer-column">
-                <h4>Programs</h4>
-                <a href="#">Art & Design</a>
-                <a href="#">Business</a>
-                <a href="#">IT & Software</a>
-                <a href="#">Languages</a>
-                <a href="#">Programming</a>
-            </div>
-            
-            <div class="footer-column footer-contact">
-                <h4>Contact Us</h4>
-                <p>Address: 123 Main Street, Anytown, CA 12345</p>
-                <p>Tel: +(123) 456-7890</p>
-                <p>Mail: bywayedu@webkul.in</p>
-                <div class="social-icons">
-                    <a href="#">f</a>
-                    <a href="#">in</a>
-                    <a href="#">G</a>
-                    <a href="#">X</a>
-                    <a href="#">⊞</a>
-                </div>
-            </div>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"></div>
+            <span>Byway</span>
+          </div>
+          <p>
+            Empowering learners through accessible and engaging online
+            education.
+          </p>
+          <p>
+            Byway is a leading online learning platform dedicated to providing
+            high-quality, flexible, and affordable educational experiences.
+          </p>
         </div>
+
+        <div class="footer-column">
+          <h4>Get Help</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">Latest Articles</a>
+          <a href="#">FAQ</a>
+        </div>
+
+        <div class="footer-column">
+          <h4>Programs</h4>
+          <a href="#">Art & Design</a>
+          <a href="#">Business</a>
+          <a href="#">IT & Software</a>
+          <a href="#">Languages</a>
+          <a href="#">Programming</a>
+        </div>
+
+        <div class="footer-column footer-contact">
+          <h4>Contact Us</h4>
+          <p>Address: 123 Main Street, Anytown, CA 12345</p>
+          <p>Tel: +(123) 456-7890</p>
+          <p>Mail: bywayedu@webkul.in</p>
+          <div class="social-icons">
+            <a href="#">f</a>
+            <a href="#">in</a>
+            <a href="#">G</a>
+            <a href="#">X</a>
+            <a href="#">⊞</a>
+          </div>
+        </div>
+      </div>
     </footer>
 
     <!-- jQuery CDN -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <!-- Main JavaScript -->
-    <script src="script.js"></script>
-</body>
+    <script type="module" src="script.js"></script>
+  </body>
 </html>

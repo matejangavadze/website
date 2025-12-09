@@ -1,97 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Byway - Sign In</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!-- Header -->
     <header class="header">
-        <a href="index.html" class="logo">
-            <div class="logo-icon"></div>
-            <span>Byway</span>
-        </a>
-        
-        <div class="nav-center">
-            <button class="categories-btn">Categories</button>
-            <div class="search-box">
-                <input type="text" placeholder="Search courses">
-            </div>
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <span>Byway</span>
+      </a>
+
+      <div class="nav-center">
+        <button class="categories-btn">Categories</button>
+        <div class="search-box">
+          <input type="text" placeholder="Search courses" />
         </div>
-        
-        <div class="nav-right">
-            <a href="#" class="teach-link">Teach on Byway</a>
-            <div class="nav-icons">
-                <span class="nav-icon" onclick="goToCart()">
-                    🛒
-                    <span class="cart-count" style="display: none;">0</span>
-                </span>
-            </div>
-            <div class="auth-buttons">
-                <a href="login.html"><button class="btn-login">Log In</button></a>
-                <a href="signup.html"><button class="btn-signup">Sign Up</button></a>
-            </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="#" class="teach-link">Teach on Byway</a>
+        <div class="nav-icons">
+          <span class="nav-icon" onclick="goToCart()">
+            🛒
+            <span class="cart-count" style="display: none">0</span>
+          </span>
         </div>
+        <div class="auth-buttons">
+          <a href="login.html"><button class="btn-login">Log In</button></a>
+          <a href="signup.html"><button class="btn-signup">Sign Up</button></a>
+        </div>
+      </div>
     </header>
 
     <!-- Main Content -->
     <main class="auth-container">
-        <!-- Form Section -->
-        <div class="auth-form-container">
-            <h1>Sign in to your account</h1>
-            
-            <form id="login-form">
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="text" id="email" placeholder="Username or Email ID">
-                    <p class="error-message" id="email-error"></p>
-                </div>
-                
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" placeholder="Enter Password">
-                    <p class="error-message" id="password-error"></p>
-                </div>
-                
-                <button type="submit" class="btn-primary">
-                    <span>Sign In</span>
-                    <span>→</span>
-                </button>
-            </form>
-            
-            <div class="social-divider">
-                <span>Sign in with</span>
-            </div>
-            
-            <div class="social-buttons">
-                <button class="social-btn">
-                    <span style="color: #1877F2;">f</span>
-                    <span>Facebook</span>
-                </button>
-                <button class="social-btn">
-                    <span style="color: #EA4335;">G</span>
-                    <span>Google</span>
-                </button>
-                <button class="social-btn">
-                    <span style="color: #00A4EF;">⊞</span>
-                    <span>Microsoft</span>
-                </button>
-            </div>
-            
-            <p style="margin-top: 30px; text-align: center; font-size: 14px; color: #666;">
-                Don't have an account? <a href="signup.html" style="color: #3b82f6;">Sign up</a>
-            </p>
+      <!-- Form Section -->
+      <div class="auth-form-container">
+        <h1>Sign in to your account</h1>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Username or Email ID" />
+            <p class="error-message" id="email-error"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter Password" />
+            <p class="error-message" id="password-error"></p>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <span>Sign In</span>
+            <span>→</span>
+          </button>
+        </form>
+
+        <div class="social-divider">
+          <span>Sign in with</span>
         </div>
-        
-        <!-- Image Section -->
-        <div class="auth-image login-image"></div>
+
+        <div class="social-buttons">
+          <button class="social-btn">
+            <span style="color: #1877f2">f</span>
+            <span>Facebook</span>
+          </button>
+          <button class="social-btn">
+            <span style="color: #ea4335">G</span>
+            <span>Google</span>
+          </button>
+          <button class="social-btn">
+            <span style="color: #00a4ef">⊞</span>
+            <span>Microsoft</span>
+          </button>
+        </div>
+
+        <p
+          style="
+            margin-top: 30px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+          "
+        >
+          Don't have an account?
+          <a href="signup.html" style="color: #3b82f6">Sign up</a>
+        </p>
+      </div>
+
+      <!-- Image Section -->
+      <div class="auth-image login-image"></div>
     </main>
 
     <!-- jQuery CDN -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <!-- Main JavaScript -->
-    <script src="script.js"></script>
-</body>
+    <script type="module" src="script.js"></script>
+  </body>
 </html>
